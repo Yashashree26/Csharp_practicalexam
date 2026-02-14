@@ -1,0 +1,35 @@
+Q2. Write a program to check the number 789 is palindrom or not 
+
+
+using System;
+
+
+
+class programtwo
+{
+    static void Main(string[]args)
+    {
+
+
+       int n = 789;
+
+       int sum = n;
+
+       int rev = 0;
+
+        while (num > 0)
+        {
+            int sum  = n % 10;
+            rev = rev * 10 + sum;
+            n /= 10;
+        }
+
+        if (sum == rev)
+
+            Console.WriteLine("Palindrome");
+
+        else
+
+            Console.WriteLine("Not Palindrome");
+    }
+}

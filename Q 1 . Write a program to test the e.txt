@@ -1,0 +1,31 @@
+Q 1 . Write a program to test the equality of two arrays.
+
+
+
+
+
+
+using System;
+
+using System.Linq;
+
+
+class programone
+{
+ static void Main(string[]args)
+ {
+         int[] arr1 = { 10, 25, 37, 46 };
+
+         int[] arr2 = { 10, 25, 37, 46};
+
+        bool areEqual = arr1.SequenceEqual(arr2);
+
+        if (areEqual)
+
+            Console.WriteLine("Arrays are equal");
+
+        else
+
+            Console.WriteLine("Arrays are not equal");
+  }
+ }
