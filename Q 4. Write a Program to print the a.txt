@@ -1,0 +1,22 @@
+Q 4. Write a Program to print the ascii code of "love" from the string "I love India".
+
+using System;
+
+class Programfour
+{
+  static void Main(string[]args)
+
+    {
+
+     char str = "love"
+     
+      foreach ( char ch in str)
+     {
+
+      Console.writeLine( ch + " = " + (int)ch);
+
+     }
+
+     }
+
+}

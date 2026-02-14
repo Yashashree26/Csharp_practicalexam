@@ -1,0 +1,29 @@
+Q 3 Write a program to calculate sum and average of array element 
+
+
+
+using System;
+
+
+
+class programthree
+{
+    static void Main(string[]args)
+    {
+       int[] arr = { 15, 20, 25, 30 };
+        int sum = 0;
+
+          for (int i = 0; i < arr.Length; i++)
+        {
+             sum += arr[i];
+        }
+
+          double average = (double)sum / arr.Length;
+
+        Console.WriteLine("Sum =  " + sum);
+
+        Console.WriteLine("Average = " + average);
+    }
+}
+      
+  
